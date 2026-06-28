@@ -1,0 +1,14 @@
+sale_id,store_id,product_id,quantity,sale_date,amount,product_name,category,price,store_name,city,region,total_revenue
+SL001,ST01,P101,3,2024-01-05,1950.0,Basmati Rice 5kg,Grocery,650.0,RetailMart Andheri,Mumbai,West,1950.0
+SL002,ST02,P105,5,2024-01-05,475.0,Colgate Toothpaste 150g,Personal Care,95.0,RetailMart Connaught Place,Delhi,North,475.0
+SL003,ST03,P110,2,2024-01-06,520.0,Amul Butter 500g,Dairy,260.0,RetailMart Koramangala,Bangalore,South,520.0
+SL004,ST04,P109,0,2024-01-06,168.0,Maggi Noodles Pack of 12,Grocery,168.0,RetailMart Salt Lake,Kolkata,East,0.0
+SL006,ST06,P107,4,2024-01-07,700.0,Surf Excel 1kg,Household,175.0,RetailMart Anna Nagar,Chennai,South,700.0
+SL007,ST07,P103,2,2024-01-07,640.0,Whole Wheat Atta 5kg,Grocery,320.0,RetailMart Viman Nagar,Pune,West,640.0
+SL008,ST08,P102,3,2024-01-08,540.0,Sunflower Oil 1L,Grocery,180.0,RetailMart Navrangpura,Ahmedabad,West,540.0
+SL011,ST10,P108,0,2024-01-09,125.0,Tata Salt 1kg,Grocery,25.0,RetailMart Sector 18,Noida,North,0.0
+SL013,ST02,P106,2,2024-01-10,420.0,Dove Soap Pack of 4,Personal Care,210.0,RetailMart Connaught Place,Delhi,North,420.0
+SL014,ST03,P113,1,2024-01-10,420.0,Nescafe Coffee 200g,Beverages,420.0,RetailMart Koramangala,Bangalore,South,420.0
+SL015,ST04,P111,6,2024-01-11,540.0,Britannia Biscuits Family Pack,Snacks,90.0,RetailMart Salt Lake,Kolkata,East,540.0
+SL017,ST06,P115,3,2024-01-12,450.0,Harpic Toilet Cleaner 1L,Household,150.0,RetailMart Anna Nagar,Chennai,South,450.0
+SL020,ST07,P109,4,2024-01-13,672.0,Maggi Noodles Pack of 12,Grocery,168.0,RetailMart Viman Nagar,Pune,West,672.0

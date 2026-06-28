@@ -1,0 +1,15 @@
+==================================================
+RetailMart Data Pipeline - Summary Report
+==================================================
+
+Total Transactions   : 13
+Total Revenue        : ₹7,327.00
+Average Revenue      : ₹563.62
+Maximum Revenue      : ₹1,950.00
+Minimum Revenue      : ₹0.00
+
+Top Selling Product  : Britannia Biscuits Family Pack
+Top Selling Store    : RetailMart Andheri
+Top Selling City     : Mumbai
+
+==================================================

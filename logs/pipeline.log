@@ -1,0 +1,85 @@
+2026-06-28 16:33:06 | INFO     | src.ingestion | Loading source 'sales_data.csv' from /home/claude/RetailMart-Data-Pipeline/data/sales_data.csv
+2026-06-28 16:33:06 | INFO     | src.ingestion | Loaded 'sales_data.csv' successfully -> shape=(20, 6)
+2026-06-28 16:33:06 | INFO     | src.ingestion | Loading source 'products.csv' from /home/claude/RetailMart-Data-Pipeline/data/products.csv
+2026-06-28 16:33:06 | INFO     | src.ingestion | Loaded 'products.csv' successfully -> shape=(15, 4)
+2026-06-28 16:33:06 | INFO     | src.ingestion | Loading source 'stores.csv' from /home/claude/RetailMart-Data-Pipeline/data/stores.csv
+2026-06-28 16:33:06 | INFO     | src.ingestion | Loaded 'stores.csv' successfully -> shape=(10, 4)
+2026-06-28 16:33:06 | INFO     | src.ingestion | --- sales_data overview ---
+2026-06-28 16:33:06 | INFO     | src.ingestion | sales_data shape: (20, 6)
+2026-06-28 16:33:06 | WARNING  | src.ingestion | sales_data: column 'quantity' has 2 missing value(s).
+2026-06-28 16:33:06 | WARNING  | src.ingestion | sales_data: column 'amount' has 2 missing value(s).
+2026-06-28 16:33:06 | INFO     | src.ingestion | --- products overview ---
+2026-06-28 16:33:06 | INFO     | src.ingestion | products shape: (15, 4)
+2026-06-28 16:33:06 | INFO     | src.ingestion | products: no missing values found.
+2026-06-28 16:33:06 | INFO     | src.ingestion | --- stores overview ---
+2026-06-28 16:33:06 | INFO     | src.ingestion | stores shape: (10, 4)
+2026-06-28 16:33:06 | INFO     | src.ingestion | stores: no missing values found.
+2026-06-28 16:33:06 | INFO     | src.cleaning | Starting sales data cleaning. Initial shape=(20, 6)
+2026-06-28 16:33:06 | WARNING  | src.cleaning | Removed 2 duplicate row(s) from sales data.
+2026-06-28 16:33:06 | WARNING  | src.cleaning | Filled 2 missing 'quantity' value(s) with 0.
+2026-06-28 16:33:06 | WARNING  | src.cleaning | Dropped 2 row(s) with NULL 'amount'.
+2026-06-28 16:33:06 | WARNING  | src.cleaning | Found 1 row(s) with non-numeric 'quantity' values; coerced to 0.
+2026-06-28 16:33:06 | WARNING  | src.cleaning | Found 1 row(s) with invalid/unparseable 'sale_date' values.
+2026-06-28 16:33:06 | INFO     | src.cleaning | Datatype conversion complete for quantity, amount, and sale_date.
+2026-06-28 16:33:06 | WARNING  | src.cleaning | Dropping 1 row(s) with invalid 'sale_date'.
+2026-06-28 16:33:06 | INFO     | src.cleaning | Sales data cleaning complete. Final shape=(15, 6)
+2026-06-28 16:33:06 | WARNING  | src.validation | Found 2 sales row(s) with invalid references. Bad store_ids=['ST11'], Bad product_ids=['P999']
+2026-06-28 16:33:06 | INFO     | src.validation | Validation complete: 13 valid rows, 2 invalid rows.
+2026-06-28 16:33:06 | INFO     | src.transformation | Merged sales+products+stores -> shape=(13, 12)
+2026-06-28 16:33:06 | INFO     | src.transformation | Calculated 'total_revenue' for 13 rows.
+2026-06-28 16:33:06 | INFO     | src.transformation | Revenue statistics -> mean=563.62, max=1950.00, min=0.00
+2026-06-28 16:33:06 | INFO     | src.transformation | Computed revenue by city for 8 cities.
+2026-06-28 16:33:06 | INFO     | src.reporting | Summary report generated successfully.
+2026-06-28 16:33:06 | INFO     | src.reporting | Summary report written to /home/claude/RetailMart-Data-Pipeline/output/summary_report.txt
+2026-06-28 22:34:03 | INFO     | src.pipeline | ============================================================
+2026-06-28 22:34:03 | INFO     | src.pipeline | PIPELINE STARTED
+2026-06-28 22:34:03 | INFO     | src.pipeline | ============================================================
+2026-06-28 22:34:03 | INFO     | src.ingestion | Loading source 'sales_data.csv' from C:\Users\daila\Downloads\RetailMart-Data-Pipeline\RetailMart-Data-Pipeline\data\sales_data.csv
+2026-06-28 22:34:03 | INFO     | src.ingestion | Loaded 'sales_data.csv' successfully -> shape=(20, 6)
+2026-06-28 22:34:03 | INFO     | src.ingestion | Loading source 'products.csv' from C:\Users\daila\Downloads\RetailMart-Data-Pipeline\RetailMart-Data-Pipeline\data\products.csv
+2026-06-28 22:34:03 | INFO     | src.ingestion | Loaded 'products.csv' successfully -> shape=(15, 4)
+2026-06-28 22:34:03 | INFO     | src.ingestion | Loading source 'stores.csv' from C:\Users\daila\Downloads\RetailMart-Data-Pipeline\RetailMart-Data-Pipeline\data\stores.csv
+2026-06-28 22:34:03 | INFO     | src.ingestion | Loaded 'stores.csv' successfully -> shape=(10, 4)
+2026-06-28 22:34:03 | INFO     | src.ingestion | --- sales_data overview ---
+2026-06-28 22:34:03 | INFO     | src.ingestion | sales_data shape: (20, 6)
+2026-06-28 22:34:03 | INFO     | src.ingestion | --- products overview ---
+2026-06-28 22:34:03 | INFO     | src.ingestion | products shape: (15, 4)
+2026-06-28 22:34:03 | INFO     | src.ingestion | --- stores overview ---
+2026-06-28 22:34:03 | INFO     | src.ingestion | stores shape: (10, 4)
+2026-06-28 22:34:03 | WARNING  | src.ingestion | sales_data: column 'quantity' has 2 missing value(s).
+2026-06-28 22:34:03 | WARNING  | src.ingestion | sales_data: column 'amount' has 2 missing value(s).
+2026-06-28 22:34:03 | INFO     | src.ingestion | products: no missing values found.
+2026-06-28 22:34:03 | INFO     | src.ingestion | stores: no missing values found.
+2026-06-28 22:34:03 | INFO     | src.cleaning | Starting sales data cleaning. Initial shape=(20, 6)
+2026-06-28 22:34:03 | WARNING  | src.cleaning | Removed 2 duplicate row(s) from sales data.
+2026-06-28 22:34:03 | WARNING  | src.cleaning | Filled 2 missing 'quantity' value(s) with 0.
+2026-06-28 22:34:03 | WARNING  | src.cleaning | Dropped 2 row(s) with NULL 'amount'.
+2026-06-28 22:34:03 | WARNING  | src.cleaning | Found 1 row(s) with non-numeric 'quantity' values; coerced to 0.
+2026-06-28 22:34:03 | WARNING  | src.cleaning | Found 1 row(s) with invalid/unparseable 'sale_date' values.
+2026-06-28 22:34:03 | INFO     | src.cleaning | Datatype conversion complete for quantity, amount, and sale_date.
+2026-06-28 22:34:03 | WARNING  | src.cleaning | Dropping 1 row(s) with invalid 'sale_date'.
+2026-06-28 22:34:03 | INFO     | src.cleaning | Sales data cleaning complete. Final shape=(15, 6)
+2026-06-28 22:34:03 | INFO     | src.pipeline | Saved cleaned sales data to C:\Users\daila\Downloads\RetailMart-Data-Pipeline\RetailMart-Data-Pipeline\output\cleaned_sales.csv
+2026-06-28 22:34:03 | WARNING  | src.validation | Found 2 sales row(s) with invalid references. Bad store_ids=['ST11'], Bad product_ids=['P999']
+2026-06-28 22:34:03 | INFO     | src.validation | Validation complete: 13 valid rows, 2 invalid rows.
+2026-06-28 22:34:03 | INFO     | src.transformation | Merged sales+products+stores -> shape=(13, 12)
+2026-06-28 22:34:03 | INFO     | src.transformation | Calculated 'total_revenue' for 13 rows.
+2026-06-28 22:34:03 | INFO     | src.transformation | Revenue statistics -> mean=563.62, max=1950.00, min=0.00
+2026-06-28 22:34:03 | INFO     | src.pipeline | Saved merged data to C:\Users\daila\Downloads\RetailMart-Data-Pipeline\RetailMart-Data-Pipeline\output\merged_data.csv
+2026-06-28 22:34:03 | INFO     | src.transformation | Computed revenue by city for 8 cities.
+2026-06-28 22:34:03 | INFO     | src.pipeline | Saved city revenue breakdown to C:\Users\daila\Downloads\RetailMart-Data-Pipeline\RetailMart-Data-Pipeline\output\city_revenue.csv
+2026-06-28 22:34:03 | INFO     | src.transformation | Computed top 3 selling products.
+2026-06-28 22:34:03 | INFO     | src.transformation | Computed top 3 selling stores.
+2026-06-28 22:34:03 | INFO     | src.database | Database engine created -> sqlite:///C:/Users/daila/Downloads/RetailMart-Data-Pipeline/RetailMart-Data-Pipeline/output/retailmart.db
+2026-06-28 22:34:03 | INFO     | src.database | Executed create_table.sql successfully.
+2026-06-28 22:34:03 | INFO     | src.database | Loaded 13 rows into table 'retail_sales'.
+2026-06-28 22:34:03 | INFO     | src.database | Loaded 'products' (15 rows) and 'stores' (10 rows) master tables.
+2026-06-28 22:34:03 | INFO     | src.database | Executed SQL file 'top_products.sql' -> 3 row(s) returned.
+2026-06-28 22:34:03 | INFO     | src.database | Executed SQL file 'revenue_per_store.sql' -> 13 row(s) returned.
+2026-06-28 22:34:03 | INFO     | src.database | Executed SQL file 'missing_products.sql' -> 3 row(s) returned.
+2026-06-28 22:34:03 | INFO     | src.database | Executed SQL file 'missing_stores.sql' -> 2 row(s) returned.
+2026-06-28 22:34:03 | INFO     | src.database | Executed SQL file 'revenue_by_city.sql' -> 8 row(s) returned.
+2026-06-28 22:34:03 | INFO     | src.database | Executed SQL file 'daily_revenue.sql' -> 9 row(s) returned.
+2026-06-28 22:34:03 | INFO     | src.reporting | Summary report generated successfully.
+2026-06-28 22:34:03 | INFO     | src.reporting | Summary report written to C:\Users\daila\Downloads\RetailMart-Data-Pipeline\RetailMart-Data-Pipeline\output\summary_report.txt
+2026-06-28 22:34:03 | INFO     | src.pipeline | PIPELINE COMPLETED SUCCESSFULLY

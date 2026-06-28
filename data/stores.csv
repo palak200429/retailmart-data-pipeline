@@ -1,0 +1,11 @@
+store_id,store_name,city,region
+ST01,RetailMart Andheri,Mumbai,West
+ST02,RetailMart Connaught Place,Delhi,North
+ST03,RetailMart Koramangala,Bangalore,South
+ST04,RetailMart Salt Lake,Kolkata,East
+ST05,RetailMart Banjara Hills,Hyderabad,South
+ST06,RetailMart Anna Nagar,Chennai,South
+ST07,RetailMart Viman Nagar,Pune,West
+ST08,RetailMart Navrangpura,Ahmedabad,West
+ST09,RetailMart Indiranagar,Bangalore,South
+ST10,RetailMart Sector 18,Noida,North
